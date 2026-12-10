@@ -1,0 +1,74 @@
+[
+  {
+    "customer_id": "C-001",
+    "effective_date": "2026-01-01",
+    "name": "Ana Lima",
+    "email": "ana.lima@example.com",
+    "city": "Leeds",
+    "tier": "standard"
+  },
+  {
+    "customer_id": "C-001",
+    "effective_date": "2026-02-10",
+    "name": "Ana Lima",
+    "email": "ana.lima@example.com",
+    "city": "Manchester",
+    "tier": "standard"
+  },
+  {
+    "customer_id": "C-002",
+    "effective_date": "2026-01-01",
+    "name": "Ben Okafor",
+    "email": "ben.okafor@example.com",
+    "city": "York",
+    "tier": "standard"
+  },
+  {
+    "customer_id": "C-003",
+    "effective_date": "2026-01-15",
+    "name": "Chloe Smith",
+    "email": "chloe.smith@example.com",
+    "city": "Bath",
+    "tier": "gold"
+  },
+  {
+    "customer_id": "C-002",
+    "effective_date": "2026-02-01",
+    "name": "Ben Okafor",
+    "email": "ben.okafor@example.com",
+    "city": "York",
+    "tier": "gold"
+  },
+  {
+    "customer_id": "C-002",
+    "effective_date": "2026-02-20",
+    "name": "Ben Okafor-Reid",
+    "email": "ben.okafor@example.com",
+    "city": "York",
+    "tier": "gold"
+  },
+  {
+    "customer_id": "C-003",
+    "effective_date": "2026-03-01",
+    "name": " Chloe Smith ",
+    "email": "Chloe.Smith@Example.com",
+    "city": "Bath ",
+    "tier": "gold"
+  },
+  {
+    "customer_id": "C-004",
+    "effective_date": "2026-03-01",
+    "name": "Dev Patel",
+    "email": "dev.patel@example.com",
+    "city": "Hull",
+    "tier": "standard"
+  },
+  {
+    "customer_id": "C-001",
+    "effective_date": "2026-03-05",
+    "name": "Ana Lima",
+    "email": "ana.lima@example.com",
+    "city": "Manchester",
+    "tier": "gold"
+  }
+]
